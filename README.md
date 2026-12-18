@@ -9,15 +9,17 @@ Reusable Codex skills for Tower Freak Games projects. The skills describe produc
 - `pixel-depth-art` handles camera, occlusion, parallax, and 2D or 3D-assisted depth.
 - `game-performance-budgeting` turns profiler evidence into small, reversible performance changes.
 
-The `templates` directory contains a compact project state packet and an asset contract. The install script links these skills into the local Codex skill directory with a `tfg-` prefix.
+The `templates` directory contains a compact project state packet and an asset contract.
 
-## Install
+## Install with the Skills CLI
+
+Install the complete studio package globally with the Vercel Skills CLI.
 
 ```sh
-TFG_SKILLS_HOME="$HOME/.agents/skills" ./scripts/install-global.sh
+npx skills add tower-freak-games/skills --global --all
 ```
 
-Set `TFG_SKILLS_HOME` to another skill directory when the host uses a different global location. Projects should pin or copy the skill revision they depend on when reproducibility matters.
+Use `--agent Codex --skill "*"` when installing only for Codex. Projects should pin or copy the skill revision they depend on when reproducibility matters.
 
 ## Project composition
 
